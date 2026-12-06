@@ -4,7 +4,7 @@
 
 1. Dilakukan saat membuat repository Git baru di direktori proyek.
    ``` bash
-    $ git clone https://github.com/aurelliazhr/MiniMinds.git
+    $ git clone https://github.com/aurelliazhr/Projek-Toko-Pakaian-C-A-s-.git
     ``` 
 2. ``` bash
    $ cd MiniMinds
