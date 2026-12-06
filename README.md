@@ -7,7 +7,7 @@
     $ git clone https://github.com/aurelliazhr/Projek-Toko-Pakaian-C-A-s-.git
     ``` 
 2. ``` bash
-   $ cd MiniMinds
+   $ cd Projek-Toko-Pakaian-C-A-s-
    ```
 3. ``` bash
    $ composer update
